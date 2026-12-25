@@ -54,6 +54,6 @@ In `NetworkAnimateHandOnInput.cs`, `gripValue` is read from `pinchAnimationActio
 
 This repository releases implementation code only. It does not contain study recordings, interview transcripts, or participant information; such raw qualitative data can identify participants and are not publicly shareable. The interview guide and manuscript are not part of this repository.
 
-## Contact
+## Contributors
 
 I-am-Ling ([@I-am-Ling](https://github.com/I-am-Ling))
