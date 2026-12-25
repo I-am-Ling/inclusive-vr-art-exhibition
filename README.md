@@ -56,4 +56,4 @@ This repository releases implementation code only. It does not contain study rec
 
 ## Contributors
 
-I-am-Ling ([@I-am-Ling](https://github.com/I-am-Ling))
+Jingling Zhang，The Hong Kong University of Science and Technology (Guangzhou)
